@@ -24,3 +24,27 @@ Explore the dashboards below. Each has its own dedicated README with more detail
 
 
 [**View Full Project 1 Details (README)**](/Data_Jobs_V1/README.md)
+
+## Data jobs Dashboard 2.0 (V2 Single-page focus)
+
+
+![Data Jobs DB GIF](/images/Project2_page1.png)
+
+## Key Power BI Skills Utilized (demonstrating progression):
+
+* Advanced dashboard Design (Single-page UX & Optimization)
+* Complex Power Query Transformations
+* Star Schema Data Modeling Principles
+* Explicit DAX Measures (e.g., 'CALCULATE', context modifiers)
+* Dynamic Visualizations (driven by Parameters/Slicers)
+* Field & Numeric Parameter Implementation for "What-If" Analysis
+* Enhanced Geospatial Insights
+* Advanced Card Visualizations
+* Optimized Slicers & Advanced Cross-Filtering Techniques
+* Report Performance Considerations
+
+[**View Full Project 2 Details (README)**](/Data_Jobs_V2/README.md)
+
+## About this Portfolio
+
+Each dashboard linked above has its own detailed 'README.md' file within its respective project folder. These offers deeper insights into the project objectives, data sources, specific Power Bi techniques employed, and a closer look at the dashboard build.
